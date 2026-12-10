@@ -9,6 +9,7 @@
 
 <br/>
 
+<a href="https://mahendar-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-mahendar--portfolio.vercel.app-00C9A7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="mailto:mahendar1241@gmail.com"><img src="https://img.shields.io/badge/Email-mahendar1241%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://github.com/mahendar-maddela"><img src="https://img.shields.io/badge/GitHub-mahendar--maddela-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <a href="https://www.linkedin.com/in/mahendar-maddela-629b33277"><img src="https://img.shields.io/badge/LinkedIn-Mahendar_Maddela-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -163,10 +164,11 @@ Connected applications for device communication, telemetry, remote operations, p
 
 ## 🤝 Let's Connect
 
-Reach out via [LinkedIn](https://www.linkedin.com/in/mahendar-maddela-629b33277), [email](mailto:mahendar1241@gmail.com), or [GitHub](https://github.com/mahendar-maddela). I'm open to conversations about **EV charging, IoT platforms, backend systems, cloud applications, and AI**.
+Explore my work at my [portfolio](https://mahendar-portfolio.vercel.app/), or reach out via [LinkedIn](https://www.linkedin.com/in/mahendar-maddela-629b33277), [email](mailto:mahendar1241@gmail.com), or [GitHub](https://github.com/mahendar-maddela). I'm open to conversations about **EV charging, IoT platforms, backend systems, cloud applications, and AI**.
 
 <div align="center">
 
+<a href="https://mahendar-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Visit_My_Portfolio-00C9A7?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit my portfolio"/></a>
 <a href="mailto:mahendar1241@gmail.com"><img src="https://img.shields.io/badge/Send_an_Email-00C9A7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"/></a>
 <a href="https://www.linkedin.com/in/mahendar-maddela-629b33277"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
 <a href="https://github.com/mahendar-maddela"><img src="https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub"/></a>
