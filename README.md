@@ -1,5 +1,6 @@
 \<!-- ═══════════════════════ HERO ═══════════════════════ -->
 
+
 \<div align="center">
 
 \<img src="[https://capsule-render.vercel.app/api?type=waving&height=220&color=0:080B16,50:101B35,100:172554&text=Mahendar%20Maddela&fontColor=E2E8F0&fontSize=48&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20IoT%20%7C%20EV%20Charging&descSize=16&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=220\&color=0:080B16,50:101B35,100:172554\&text=Mahendar%20Maddela\&fontColor=E2E8F0\&fontSize=48\&fontAlignY=38\&desc=Full%20Stack%20Developer%20%7C%20IoT%20%7C%20EV%20Charging\&descSize=16\&descAlignY=58\&animation=fadeIn)" width="100%" />
